@@ -1,0 +1,13 @@
+{
+  "name": "uh-sugarland-student-center",
+  "version": "1.0.0",
+  "description": "UH Sugar Land Student Center website (CIS 2336)",
+  "main": "backend/app.js",
+  "scripts": {
+    "start": "node backend/app.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  },
+  "license": "ISC"
+}

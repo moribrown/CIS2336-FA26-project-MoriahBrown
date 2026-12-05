@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home | UH Sugar Land Student Center</title>
+  <meta name="description" content="Your living room on campus.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="top-strip"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Student Center<small>University of Houston &middot; Sugar Land</small></a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <!-- Navigation is built by script.js (dynamic menu) -->
+      <nav id="site-nav" aria-label="Main">
+        <noscript><a href="index.html" style="color:#fff">Home</a></noscript>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+    <section class="hero" aria-labelledby="home-title">
+      <div class="wrap split">
+        <div>
+          <h1 id="home-title">Your Campus. Your People. Your Center.</h1>
+          <p>Your place to study, unwind, and connect. Join an organization, catch an event,or grab a coffee between classes.</p>
+          <p><a class="btn" href="student-life.html">See what's happening</a></p>
+        </div>
+        <div class="hero-media"><img src="images/Chill area.jpeg" alt="Chill area in the Student Center" width="1000" height="700"></div>
+      </div>
+    </section>
+
+    <section class="band" aria-labelledby="quick">
+      <div class="wrap">
+        <h2 id="quick">Start here</h2>
+        <div class="card-row">
+          <article class="card"><h3>Find your people</h3><p>Browse registered student organizations and upcoming events.</p><a href="student-life.html">Student Life</a></article>
+          <article class="card"><h3>Reserve a room</h3><p>Game room, study lounge, creative lab and more for your group.</p><a href="roombooking.html">Book a room</a></article>
+          <article class="card"><h3>Eat and recharge</h3><p>Brazos Cafe and a quiet meditation room under one roof.</p><a href="dining.html">Dining</a></article>
+          <article class="card"><h3>Get support</h3><p>Mental health and advising resources, one click away.</p><a href="resources.html">Resources</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="tour">
+      <div class="wrap split">
+        <div>
+          <h2 id="tour">Take a look around</h2>
+          <p>A quick sample video stands in here for the future Student Center tour. </p>
+        </div>
+        <div class="video-frame">
+         <iframe width="560" height="315" src="https://www.youtube.com/embed/kInDUV7JLlk?si=WeVbwbIlNJSJFSWu" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <section aria-labelledby="dev-contact">
+        <h2 id="dev-contact">Developer Contact</h2>
+        <p><strong>Name:</strong> Moriah Brown</p>
+        <p><strong>UH email:</strong> <a href="mailto:msbrown7@cougarnet.uh.edu">msbrown7@cougarnet.uh.edu</a></p>
+      </section>
+      <section aria-labelledby="foot-links">
+        <h2 id="foot-links">Quick Links</h2>
+        <p><a href="roombooking.html">Book a room</a></p>
+        <p><a href="FAQ.html">FAQ</a></p>
+        <p><a href="reference.html">Reference</a></p>
+      </section>
+      <p>&copy; <span id="year">2026</span> UH Sugar Land Student Center. Student project for CIS 2336.</p>
+    </div>
+  </footer>
+</body>
+</html>

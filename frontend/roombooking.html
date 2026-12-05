@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Book a Room | UH Sugar Land Student Center</title>
+  <meta name="description" content="Reserve a Student Center room.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="top-strip"></div>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">Student Center<small>University of Houston &middot; Sugar Land</small></a>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <!-- Navigation is built by script.js (dynamic menu) -->
+      <nav id="site-nav" aria-label="Main">
+        <noscript><a href="index.html" style="color:#fff">Home</a></noscript>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+
+    <section aria-labelledby="book-title">
+      <div class="wrap split" style="align-items:start">
+        <div>
+          <h1 id="book-title" class="page-title">Book a Room</h1>
+          <p>Fill out the form and we'll check that the room is free. All fields are required except notes.</p>
+          <div class="room-info" id="room-info" aria-live="polite">Select a room to see details.</div>
+        </div>
+        <form id="booking-form" novalidate>
+          <div id="form-status" role="status" tabindex="-1"></div>
+
+          <div class="field">
+            <label for="name">Full name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <span class="error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="email">UH email</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="you@cougarnet.uh.edu" required>
+            <span class="error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="room">Room</label>
+            <select id="room" name="room" required>
+              <option value="">Choose a room</option>
+              <option value="game-room">Game Room</option>
+              <option value="study-lounge">Study Lounge</option>
+              <option value="creative-lab">Creative Lab</option>
+              <option value="media-room">Media Room</option>
+              <option value="meeting-room">Org Meeting Room</option>
+            </select>
+            <span class="error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="date">Date</label>
+            <input id="date" name="date" type="date" required>
+            <span class="error" aria-live="polite"></span>
+          </div>
+
+          <div class="form-row">
+            <div class="field">
+              <label for="start">Start time</label>
+              <input id="start" name="start" type="time" min="08:00" max="21:00" required>
+              <span class="error" aria-live="polite"></span>
+            </div>
+            <div class="field">
+              <label for="end">End time</label>
+              <input id="end" name="end" type="time" min="08:00" max="21:00" required>
+              <span class="error" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="guests">Number of people</label>
+            <input id="guests" name="guests" type="number" min="1" step="1" inputmode="numeric" required>
+            <span class="hint">Maximum depends on the room.</span>
+            <span class="error" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="notes">Notes (optional)</label>
+            <textarea id="notes" name="notes" rows="3" maxlength="300"></textarea>
+            <span class="error" aria-live="polite"></span>
+          </div>
+
+          <button class="btn" type="submit">Request room</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <section aria-labelledby="dev-contact">
+        <h2 id="dev-contact">Developer Contact</h2>
+        <p><strong>Name:</strong> Moriah Brown</p>
+        <p><strong>UH email:</strong> <a href="mailto:YOUR-ID@cougarnet.uh.edu">YOUR-ID@cougarnet.uh.edu</a></p>
+      </section>
+      <section aria-labelledby="foot-links">
+        <h2 id="foot-links">Quick Links</h2>
+        <p><a href="roombooking.html">Book a room</a></p>
+        <p><a href="FAQ.html">FAQ</a></p>
+        <p><a href="reference.html">Reference</a></p>
+      </section>
+      <p>&copy; <span id="year">2026</span> UH Sugar Land Student Center. Student project for CIS 2336.</p>
+    </div>
+  </footer>
+</body>
+</html>
